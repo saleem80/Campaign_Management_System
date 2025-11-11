@@ -5,7 +5,6 @@ Django REST API for managing discount campaigns with cart/delivery discounts, ti
 ## Setup
 
 ```bash
-cd "Masters india assignment"
 python manage.py migrate
 python manage.py runserver
 ```
